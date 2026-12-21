@@ -320,7 +320,7 @@
           kakao.maps.load(function () {
             try {
               var center = new kakao.maps.LatLng(37.5665, 126.978);
-              var map = new kakao.maps.Map(mapEl, { center: center, level: 3 });
+              var map = new kakao.maps.Map(mapEl, { center: center, level: 4 });
               mapEl.classList.add("is-ready");
 
               var geocoder = new kakao.maps.services.Geocoder();
